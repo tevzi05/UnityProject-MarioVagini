@@ -8,7 +8,7 @@ public class Mario : MonoBehaviour
 {
     private Vector2 inputvector; //с помощью этого инвалид передвигается по осям координат
     private float movespeed = 4f;
-    private float jumpForce = 5f;
+    public float jumpForce = 5f;
     private bool isGround;
     public LayerMask Ground;
     public Transform groundCheck;
